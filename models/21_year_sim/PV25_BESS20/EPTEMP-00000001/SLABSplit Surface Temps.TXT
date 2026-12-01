@@ -1,0 +1,1 @@
+       Day       Hour   Perim Out Ts    Core Out Ts    Inside Temp

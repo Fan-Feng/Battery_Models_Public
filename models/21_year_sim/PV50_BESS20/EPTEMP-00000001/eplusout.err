@@ -1,0 +1,75 @@
+Program Version,EnergyPlus, Version 24.2.0-94a887817b, YMD=2026.11.15 15:41,
+   ** Warning ** Output:PreprocessorMessage="GroundTempCalc - Slab" has the following Warning condition:
+   **   ~~~   ** Slab thickness [0.100 m] reset to 0.122 m  for computational stability.
+   ************* Beginning Zone Sizing Calculations
+   ** Warning ** RunPeriod: object=ANNUAL, start weekday (SUNDAY) does not match the start year (2010), corrected to FRIDAY.
+   ** Warning ** Weather file location will be used rather than entered (IDF) Location object.
+   **   ~~~   ** ..Location object=TAMPA-MACDILL.AFB_FL_USA WMO=747880
+   **   ~~~   ** ..Weather File Location=Tampa International Ap FL USA TMY3 WMO#=722110
+   **   ~~~   ** ..due to location differences, Latitude difference=[0.12] degrees, Longitude difference=[1.00E-002] degrees.
+   **   ~~~   ** ..Time Zone difference=[0.0] hour(s), Elevation difference=[25.00] percent, [2.00] meters.
+   ** Warning ** CalculateZoneVolume: 1 zone is not fully enclosed. For more details use:  Output:Diagnostics,DisplayExtrawarnings; 
+   ** Warning ** CheckUsedConstructions: There are 12 nominally unused constructions in input.
+   **   ~~~   ** For explicit details on each unused construction, use Output:Diagnostics,DisplayExtraWarnings;
+   ** Warning ** AirflowNetwork::Solver::get_input: AirflowNetwork:SimulationControl object, 
+   **   ~~~   ** ..Specified AirflowNetwork Control = "MultizoneWithDistribution" and ZoneVentilation:* objects are present.
+   **   ~~~   ** ..ZoneVentilation objects will not be simulated.
+   ** Warning ** Kinetic Battery Model: BATTERYSIMPLE has a charging/discharging voltage curve conflict.
+   **   ~~~   ** Discharging voltage is higher than charging voltage which may potentially lead to an imbalance in the stored energy.
+   **   ~~~   ** Check the charging and discharging curves to make sure that the charging voltage is greater than discharging.
+   **   ~~~   ** Also check the charging and discharging energy outputs to find any discrepancies.
+   **   ~~~   ** Charged fraction = 0.0, Charging voltage = 11.000 V, Discharging voltage = 12.591 V
+   **   ~~~   ** Charged fraction = 0.1, Charging voltage = 11.001 V, Discharging voltage = 12.592 V
+   **   ~~~   ** Charged fraction = 0.2, Charging voltage = 11.002 V, Discharging voltage = 12.593 V
+   **   ~~~   ** Charged fraction = 0.3, Charging voltage = 11.003 V, Discharging voltage = 12.594 V
+   **   ~~~   ** Charged fraction = 0.4, Charging voltage = 11.004 V, Discharging voltage = 12.595 V
+   **   ~~~   ** Charged fraction = 0.5, Charging voltage = 11.005 V, Discharging voltage = 12.595 V
+   **   ~~~   ** Charged fraction = 0.6, Charging voltage = 11.006 V, Discharging voltage = 12.596 V
+   **   ~~~   ** Charged fraction = 0.7, Charging voltage = 11.007 V, Discharging voltage = 12.597 V
+   **   ~~~   ** Charged fraction = 0.8, Charging voltage = 11.008 V, Discharging voltage = 12.598 V
+   **   ~~~   ** Charged fraction = 0.9, Charging voltage = 11.009 V, Discharging voltage = 12.599 V
+   **   ~~~   ** Charged fraction = 1.0, Charging voltage = 11.010 V, Discharging voltage = 12.600 V
+   ************* Beginning System Sizing Calculations
+   ** Warning ** The Standard Ratings is calculated for Coil:Cooling:DX:SingleSpeed = DX COOLING COIL_UNIT1 but not at the AHRI test condition due to curve out of bound.
+   **   ~~~   **  Review the Standard Ratings calculations in the Engineering Reference for this coil type. Also, use Output:Diagnostics, DisplayExtraWarnings for further guidance.
+   ** Warning ** Coil:WaterHeating:AirToWaterHeatPump:Wrapped "HEAT PUMP WATER HEATER EVAPORATOR_UNIT1": Rated air volume flow rate per watt of rated total water heating capacity is out of range
+   **   ~~~   ** Min Rated Vol Flow Per Watt=[4.027E-005], Rated Vol Flow Per Watt=[1.260E-004], Max Rated Vol Flow Per Watt=[8.056E-005]. See Input-Output Reference Manual for valid range.
+   ** Warning ** Water heater = WATER HEATER_TANK_UNIT1:  Recovery Efficiency and Energy Factor could not be calculated during the test for standard ratings
+   **   ~~~   ** Setpoint was never recovered and/or heater never turned on
+   ** Warning ** Check input. Pump nominal power or motor efficiency is set to 0, for pump=MAINS PRESSURE_UNIT1
+   ** Warning ** AirflowNetwork::Solver::validate_distribution: Heat pump water heater is simulated along with an AirflowNetwork but is not included in the AirflowNetwork.
+   ************* Testing Individual Branch Integrity
+   ************* All Branches passed integrity testing
+   ************* Testing Individual Supply Air Path Integrity
+   ************* All Supply Air Paths passed integrity testing
+   ************* Testing Individual Return Air Path Integrity
+   ************* All Return Air Paths passed integrity testing
+   ************* No node connection errors were found.
+   ************* Beginning Simulation
+   ** Warning ** CalcEquipmentFlowRates: "SINKS_UNIT1" - Target water temperature is greater than the hot water temperature by (2.89 C)
+   **   ~~~   **  Environment=TAMPA-MACDILL.AFB_FL_USA ANN HTG 99.6% CONDNS DB, at Simulation time=01/21 00:00 - 00:10
+   **   ~~~   ** ...target water temperature     = 40.56 C
+   **   ~~~   ** ...hot water temperature        = 37.67 C
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** CalcEquipmentFlowRates: "SHOWERS_UNIT1" - Target water temperature is greater than the hot water temperature by (2.89 C)
+   **   ~~~   **  Environment=TAMPA-MACDILL.AFB_FL_USA ANN HTG 99.6% CONDNS DB, at Simulation time=01/21 00:00 - 00:10
+   **   ~~~   ** ...target water temperature     = 40.56 C
+   **   ~~~   ** ...hot water temperature        = 37.67 C
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** CalcEquipmentFlowRates: "CLOTHES WASHER_UNIT1" - Target water temperature is greater than the hot water temperature by (11.22 C)
+   **   ~~~   **  Environment=TAMPA-MACDILL.AFB_FL_USA ANN HTG 99.6% CONDNS DB, at Simulation time=01/21 00:00 - 00:10
+   **   ~~~   ** ...target water temperature     = 48.89 C
+   **   ~~~   ** ...hot water temperature        = 37.67 C
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** CalcEquipmentFlowRates: "DISHWASHER_UNIT1" - Target water temperature is greater than the hot water temperature by (11.22 C)
+   **   ~~~   **  Environment=TAMPA-MACDILL.AFB_FL_USA ANN HTG 99.6% CONDNS DB, at Simulation time=01/21 00:00 - 00:10
+   **   ~~~   ** ...target water temperature     = 48.89 C
+   **   ~~~   ** ...hot water temperature        = 37.67 C
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** CalcEquipmentFlowRates: "BATHS_UNIT1" - Target water temperature is greater than the hot water temperature by (2.89 C)
+   **   ~~~   **  Environment=TAMPA-MACDILL.AFB_FL_USA ANN HTG 99.6% CONDNS DB, at Simulation time=01/21 00:00 - 00:10
+   **   ~~~   ** ...target water temperature     = 40.56 C
+   **   ~~~   ** ...hot water temperature        = 37.67 C
+   **   ~~~   ** ...Target water temperature should be less than or equal to the hot water temperature. Verify temperature setpoints and schedules.
+   ** Warning ** Processing Monthly Tabular Reports: Variable names not valid for this simulation
+   **   ~~~   ** ...use Output:Diagnostics,DisplayExtraWarnings; to show more details on individual variables.

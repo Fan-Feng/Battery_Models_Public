@@ -3,7 +3,7 @@
 
 Code, models and scripts for the paper:
 
-> Feng, F., Bayhan, B., Pang, Z., & Wang, Y. *An Integrated Evaluation Framework for Building Battery Energy Storage Performance and Long-Term Capacity Degradation.* Submitted to *Journal of Building Performance Simulation*. [DOI when available]
+> Feng, F., Bayhan, B., Pang, Z., & Wang, Y. *An Integrated Evaluation Framework for Building Battery Energy Storage Performance and Long-Term Capacity Degradation.* Submitted to *Journal of Building Performance Simulation*.
 
 The framework runs multi-year EnergyPlus simulations of building PV–battery systems in which the battery capacity fades during the simulation. A new EMS actuator, added to the EnergyPlus source code, sets the maximum capacity of the battery, and a Python plugin updates it once per day from a calendar and cycle aging model driven by the simulated state of charge (SOC) and battery temperature. Because the capacity changes inside a single continuous run, the battery operation, the building loads and the capacity fade stay consistent over the whole analysis period.
 
